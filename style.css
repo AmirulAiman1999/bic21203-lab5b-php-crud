@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 30px; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #333; padding: 6px 10px; }
+input, select { padding: 5px; margin: 3px 0; }
+.error { color: #b00020; }
+.ok { color: #0b6b2b; }
+form.inline { display: inline; }
+button.link { background: none; border: 0; color: #0000ee; text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
